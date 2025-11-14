@@ -1,0 +1,1 @@
+</main><footer class="py-4 bg-light"><div class="container text-center"><small class="text-muted">© 2025 BugBuddy__</small></div></footer><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/main.js"></script></body></html>

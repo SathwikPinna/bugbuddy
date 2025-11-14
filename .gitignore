@@ -1,0 +1,18 @@
+# Uploads
+uploads/projects/*
+uploads/screenshots/*
+
+# Database
+*.sql
+*.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db

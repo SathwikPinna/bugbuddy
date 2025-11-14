@@ -1,0 +1,1 @@
+function previewImage(i,id){var f=document.getElementById(i);var img=document.getElementById(id); if(f.files&&f.files[0]){var r=new FileReader(); r.onload=function(e){img.src=e.target.result; img.style.display='block'}; r.readAsDataURL(f.files[0]);}} function sendVote(url){fetch(url).then(r=>r.text()).then(t=>{alert(t);location.reload()}).catch(e=>alert(e));}
